@@ -1,0 +1,34 @@
+# Datasets
+datasets/
+*.zip
+
+# Trained model weights
+models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.pkl
+*.cbm
+
+# Generated outputs
+outputs/
+experiments/
+runs/
+storage/
+logs/
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Sensitive information
+.env
+
+# Notebook backups
+*.backup-*
+carparts_processed.zip
+
+*.zip

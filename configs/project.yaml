@@ -1,0 +1,18 @@
+random_seed: 42
+environment: development
+data:
+  datasets_root: datasets
+  preserve_vehicle_accident_groups: true
+model:
+  torch_device: cpu
+  yolo:
+    baseline: yolov8n.pt
+    comparison:
+      - yolov8s.pt
+      - yolov8m.pt
+  vlm: Qwen/Qwen2.5-VL-7B-Instruct
+  llm: Qwen/Qwen2.5-7B-Instruct
+  embedding: BAAI/bge-m3
+  reranker: BAAI/bge-reranker-v2-m3
+evaluation:
+  final_test_set_must_be_held_out: true

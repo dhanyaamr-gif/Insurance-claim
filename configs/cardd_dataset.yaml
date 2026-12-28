@@ -1,0 +1,13 @@
+# Placeholder paths describe the processed YOLO layout after official access is granted.
+# Verify the delivered COCO category IDs/schema before conversion; do not download mirrors.
+path: datasets/accident_images/cardd/processed
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: dent
+  1: scratch
+  2: crack
+  3: glass_shatter
+  4: lamp_broken
+  5: tire_flat

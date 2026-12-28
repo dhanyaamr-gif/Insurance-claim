@@ -1,0 +1,12 @@
+model_task: segment
+dataset_config: configs/carparts_dataset.yaml
+checkpoint: null
+image_size: 640
+confidence: 0.25
+device: null
+reserved_class_ids:
+  - 18
+reserved_class_handling: include transparently as reserved, never treat as a component
+output:
+  save_annotated_images: true
+  coordinate_format: pixel_xyxy_and_polygon_xy
